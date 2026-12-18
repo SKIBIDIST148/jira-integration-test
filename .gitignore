@@ -1,0 +1,23 @@
+# Бинарные файлы и сборки Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/build/
+
+# Тесты и покрытие
+*.test
+*.out
+coverage.txt
+
+# Зависимости и окружение
+vendor/
+.env
+
+# Папки IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
